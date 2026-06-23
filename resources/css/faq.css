@@ -8,6 +8,8 @@ body{
     font-family: Arial, sans-serif;
     background-color: #f4f4f4;
     color: #333333ea;
+    line-height: 1.6;
+    margin: auto;
 }
 
 header{
@@ -39,6 +41,24 @@ nav a{
 a:hover{
     color: #2fc0b4;
 }
+
+h1 {
+     color: #003366;
+}
+h2 {
+    margin-top: 30px;
+    color: #005b99;
+ }
+
+ .details{
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+ul {
+     margin-left: 20px;
+ }
 
 .question{
     width: 80%;

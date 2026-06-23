@@ -1,30 +1,7 @@
-<!DOCTYPE html>
-<html lang="fr">
+@extends('layout.app')
 
-<head>
-    <meta charset="UTF-8">
-    <title>Politique de Confidentialité</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    @vite(['resources/css/rgpd.css'])
-</head>
-
-<body>
-    <header>
-        <div class="nav">
-            <img src="{{ asset('storage/piloentretest3.webp') }}">
-            <nav>
-                <ul>
-                    <li><a href="#">Accueil</a></li>
-                    <li><a href="#">À propos</a></li>
-                    <li><a href="#">Services</a></li>
-                    <li><a href="#">Blog</a></li>
-                    <li><a href="#">Connexion</a></li>
-                </ul>
-            </nav>
-        </div>
-        
-    </header>
-    <main>
+@section('content')
+     <main>
         <section class="details">
 
             <h1>Politique de Confidentialité</h1>
@@ -70,35 +47,6 @@
                     </p>
         </section>
     </main>
-    <footer>
-        <div class ="pied">
-            <div class="foot1">
-            <h1>Pilotagedentreprise</h1>
-            <p>Plateforme francophone d'accompagnement au pilotage des organisations.
-            Notre vocation est de vous accompagner sur le chemin du succès</p>
-            </div>
-            <div class ="foot1">
-            <h1>Liens rapides</h1>
-                <ul>
-                    <li><a href="{{ route("assistance") }}">Assistance</a></li>
-                    <li><a href="{{ route("services") }}">Services</a></li>
-                    <li><a href="{{ route("faq") }}">FAQ</a></li>
-                    <li><a href="#">Connexion</a></li>
-                </ul>
-            </div>
-            <div class ="foot1">
-            <h1>Liens utiles</h1>
-                 <ul>
-                    <li><a href="{{ route("rgpd") }}">RGPD</a></li>
-                    <li><a href="{{ route("terms") }}">Terms and Conditions</a></li>
-                    <li><a href="{{ route("privacies") }}">Privacies Policies</a></li>
-                </ul>
-            </div>
-        </div>
-        <div class="elm2">
-        <p>Copyright © 2022 Design by Enooud 😊 Powered by New Digital's Road</p>
-        </div>
-    </footer>
-</body>
-
-</html>
+    
+@endsection
+   
