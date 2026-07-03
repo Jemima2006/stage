@@ -1,0 +1,162 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333333ea;
+    line-height: 1.6;
+    margin: auto;
+}
+
+header{
+    background-color: #dbe7f1;
+    color:  #333333ea;
+    flex-wrap: wrap;
+    padding: 50px;
+    
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    margin-right: 50px;
+    align-items: center;
+
+}
+
+nav li{
+    display: inline-block;
+    margin: 0 10px;
+}
+
+nav a{
+    text-decoration: none; 
+    color: #095b92;
+    font-weight: bold;
+}
+
+a:hover{
+    color: #2fc0b4;
+}
+
+h1 {
+     color: #003366;
+}
+h2 {
+    margin-top: 30px;
+    color: #005b99;
+ }
+
+ .details{
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+ul {
+     margin-left: 20px;
+ }
+
+.question{
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.title{
+    text-align: center;
+    padding-top: 120px;
+    line-height: 1.6;
+
+}
+.elem{
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid #003366;
+    border-radius: 5px;
+}
+
+.elem h2{
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.elem p{
+    line-height: 1.6;
+}
+
+.pied{
+    background-color: #dbe7f1;
+    display: flex;
+    color: #003366;
+    justify-content: space-between;
+    margin: 0 auto;
+    align-items: flex-start;
+    padding: 40px 5px; 
+    gap: 0px;
+
+    
+}
+
+
+.pied a{
+    list-style: none;
+    text-decoration: none;
+    line-height: 1.6;
+    
+}
+
+footer{
+    color: white;
+    padding: 15px;
+  
+}
+
+.foot1 p{
+    width: 100%;
+    line-height: 1.6;
+
+}
+
+.foot1 h1{
+    font-size: 20px;
+}
+.foot1{
+    max-width: 500px;
+    margin-right: 50px;
+    margin-left: 50px;
+    align-items: center;
+}
+.elm2{
+    background-color: #01080c;
+    text-align: center;
+    padding: 30px;
+    margin:  15px 0;
+}
+img{
+    max-width: 100%;
+    height: auto;
+}
+.menu {
+  position: relative;
+}
+.propositions {
+  display: none;
+  position: absolute;
+  background-color: white;
+}
+.menu:hover .propositions {
+  display: block;
+}
+.propositions a {
+  display: block;
+  padding: 2px 8px;
+  color: #333333ea;
+  text-decoration: none;
+  line-height: 1.6;
+  
+}
