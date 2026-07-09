@@ -13,6 +13,6 @@ class TuteurSeeder extends Seeder
      */
     public function run(): void
     {
-       Tuteur::factory()->count(1000)->create();
+       Tuteur::factory()->count(10)->create();
     }
 }

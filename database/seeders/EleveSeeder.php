@@ -13,6 +13,6 @@ class EleveSeeder extends Seeder
      */
     public function run(): void
     {
-        Eleve::factory()->count(1000)->create();
+        Eleve::factory()->count(10)->create();
     }
 }

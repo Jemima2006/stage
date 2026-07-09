@@ -2,13 +2,13 @@
 
 namespace Database\Factories;
 
-use App\Models\Classroom;
+use App\Models\Classeroom;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
 /**
- * @extends Factory<Classroom>
+ * @extends Factory<Classeroom>
  */
-class ClassroomFactory extends Factory
+class ClasseroomFactory extends Factory
 {
     /**
      * Define the model's default state.
@@ -29,7 +29,6 @@ class ClassroomFactory extends Factory
             'C',
             'D',
         ])
-    
         ];
     }
 }

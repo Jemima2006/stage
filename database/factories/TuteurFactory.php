@@ -17,13 +17,14 @@ class TuteurFactory extends Factory
      */
     public function definition(): array
     {
-        return [
+         return [
             'nom' => fake()->lastName(),
             'prenom' => fake()->firstName(),
             'telephone' => fake()->phoneNumber(),
             'email' => fake()->unique()->safeEmail(),
-            'adresse' => fake()->address(),
             'profession' => fake()->jobTitle(),
+            'adresse' => fake()->address(),
+            
                
         ];
     }

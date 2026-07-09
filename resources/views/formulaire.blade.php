@@ -8,45 +8,94 @@
 </head>
 <body>
 
+
     <div class="container">
         <h2>Gestion des Élèves</h2>
 
         <form action="{{ route("store") }}" method="POST">
+            @csrf
 
             <div class="info">
                 <label>Nom</label>
                 <input type="text" name="nom" placeholder="Entrez votre nom">
+                @error('nom')
+                    <p style="color:red">
+                        {{ $message }}
+                    </p>
+                @enderror
+               
             </div>
 
             <div class="info">
                 <label>Prénom</label>
                 <input type="text" name="prenom" placeholder="Entrez votre prénom">
+                @error('prenom')
+                    <p style="color:red">
+                        {{ $message }}
+                    </p>
+                @enderror
             </div>
 
             <div class="info">
                 <label>Email</label>
                 <input type="email" name="email" placeholder="Entrez votre adresse mail">
+                @error('email')
+                    <p style="color:red">
+                        {{ $message }}
+                    </p>
+                @enderror
             </div>
 
             <div class="info">
                 <label>Téléphone</label>
                 <input type="text" name="telephone" placeholder="Entrez votre numéro de téléphone">
+                @error('telephone')
+                    <p style="color:red">
+                        {{ $message }}
+                    </p>
+                @enderror
             </div>
             <div class="info">
                 <label>Parents</label>
-                <input type="text" name="tuteur_id" placeholder="Entrez le nom de vos parents">
+                <select name="tuteurs">
+                <option value="">Selectionnez le nom de vos parents</option>
+                    @foreach ($parents as $item)
+                        <option value={{ $item ->id}}>
+                            {{$item ->nom}} {{$item ->prenom}}
+
+                        </option>
+                    @endforeach
+                       
+                </select>
+                @error('tuteurs')
+                    <p style="color:red">
+                        {{ $message }}
+                    </p>
+                @enderror
             </div>
+           
             <div class="info">
-                <label>Clients</label>
-                <input type="text" name="client_id" placeholder="Entrez le nom de votre sponsor">
+                <label>Classeroom</label>
+                <select name="classes" >
+                    <option value="">Entrez votre classe</option>
+                    @foreach ($classrooms as $classroom)
+                        <option value={{ $classroom ->id}}>
+                            {{$classroom->nom}} {{$classroom->prenom}}
+
+                        </option>
+                    @endforeach
+                </select>
+                @error('classes')
+                    <p style="color:red">
+                        {{ $message }}
+                    </p>
+                @enderror
+             
             </div>
-            <div class="info">
-                <label>Numeros de classe</label>
-                <input type="text" name="classroom_id" placeholder="Entrez le numero de votre classe">
-            </div>
-            
             <div class="buttons">
                   <button type="submit">Terminer</button>
+           
+                <a href="{{ route ("liste") }}">Retour</a>
             </div>
 
         </form>

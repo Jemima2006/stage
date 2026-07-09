@@ -5,61 +5,88 @@ namespace App\Http\Controllers;
 use App\Models\Tuteur;
 use Illuminate\Http\Request;
 
-class TuteurController extends Controller
+class tuteurController extends Controller
 {
-    /**
-     * Display a listing of the resource.
-     */
-    public function index()
-    {
-        //
+    public function listetuteur(){
+        $tuteurs = tuteur::orderBy('id','desc')->get();
+        //$parents = Tuteur::all();
+        return view ('listetuteurs',compact('tuteurs'));
+        //return view('liste', compact('tuteurs'));
     }
-
-    /**
-     * Show the form for creating a new resource.
-     */
-    public function create()
+       public function create(Request $request)
     {
-        //
+        $tuteurs = tuteur::all();
+        
+         return view('ajoututeur',compact('tuteurs'));
+        
     }
-
-    /**
-     * Store a newly created resource in storage.
-     */
     public function store(Request $request)
+    
+{
+    
+ $validated = $request->validate([
+        'nom' => ['required', 'max:255'],
+        'prenom' => ['required', 'max:255'],
+        'telephone' => ['required', 'unique:tuteurs,telephone'],
+        'email' => ['required', 'email', 'unique:tuteurs,email'],
+        'profession' => ['required'],
+        'adresse' => ['required'],
+    ]);
+    $tuteur = new tuteur();
+        $tuteur->nom = $validated['nom'];
+        $tuteur->prenom = $validated['prenom'];
+        $tuteur->telephone = $validated['telephone'];
+        $tuteur->email = $validated['email'];
+        $tuteur->profession= $validated['profession'];
+        $tuteur->adresse = $validated['adresse'];
+        
+
+        $tuteur->save();
+
+        
+    return redirect('/listetuteurs');
+}
+     
+    public function edit($id)
     {
-        //
+        $tuteur = tuteur::all();
+        $tuteur = tuteur::find($id);
+        //select*from tuteurs where id =?
+        return view('updatetuteur', compact('tuteur','tuteur'));
+        //return ($tuteur);
+    }
+    public function update(Request $request, $id)
+    {
+        $tuteur = tuteur::find($id);
+     
+ 
+
+        $tuteur->nom = $request->nom;
+        $tuteur->prenom = $request->prenom;
+        $tuteur->telephone = $request->telephone;
+        $tuteur->email = $request->email;
+        $tuteur->profession = $request->profession;
+        $tuteur->adresse= $request->adresse;
+       
+   
+        //dd($request->all());
+        $tuteur->save();
+
+        return redirect('/listetuteurs');
     }
 
     /**
-     * Display the specified resource.
-     */
-    public function show(Tuteur $tuteur)
-    {
-        //
-    }
-
-    /**
-     * Show the form for editing the specified resource.
-     */
-    public function edit(Tuteur $tuteur)
-    {
-        //
-    }
-
-    /**
-     * Update the specified resource in storage.
-     */
-    public function update(Request $request, Tuteur $tuteur)
-    {
-        //
-    }
-
+     * Update the specified resource in storage
     /**
      * Remove the specified resource from storage.
      */
-    public function destroy(Tuteur $tuteur)
+    public function destroy(tuteur $tuteur, $id)
     {
-        //
+        $tuteur = tuteur::find($id);
+
+        $tuteur->delete();
+
+        return redirect('/listetuteurs');
     }
 }
+

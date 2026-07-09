@@ -22,9 +22,10 @@ class EleveFactory extends Factory
             'prenom' => fake()->firstName(),
             'email' => fake()->unique()->safeEmail(),
             'telephone' => fake()->phoneNumber(),
-            'classroom_id' => fake()->numberBetween(1, 50),   
-            'tuteur_id' => fake()->numberBetween(1, 50),
-            'client_id' => fake()->numberBetween(1, 50),
+            'classeroom_id' => fake()->numberBetween(1, 10),   
+            'tuteur_id' => fake()->numberBetween(1, 10),
+          
+            
         ];
     }
 }

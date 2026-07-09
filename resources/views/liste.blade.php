@@ -29,7 +29,7 @@
                 <th>Téléphone</th>
                 <th>Classe</th>
                 <th>Parents</th>
-                <th>Clients</th>
+                <th>Professions</th>
                 <th>Actions</th>
             </tr>
         </thead>
@@ -42,12 +42,23 @@
                     <td>{{ $eleve->prenom }}</td>
                     <td>{{ $eleve->email }}</td>
                     <td>{{ $eleve->telephone }}</td>
-                    <td>{{ $eleve->classroom_id}}</td>
-                    <td>{{ $eleve->tuteur_id}}</td>
-                    <td>{{ $eleve->client_id}}</td>
+                    <td>{{ $eleve->classeroom->nom}}
+                        {{ $eleve->classeroom->code_classe}}
+                    </td>
+                    <td>{{ $eleve->tuteur->nom}}
+                        {{ $eleve->tuteur->prenom}}
+                         
+                    </td>
+                    <td>{{ $eleve->tuteur->profession}}
+                         
+                    </td>
+                   
+                    
 
-                    <td>
+                    <td class="actions">
                         <a href="{{ route("update",$eleve->id) }}">Modifier</a>
+                    
+                    
                          <form action="{{ route("destroy", $eleve->id) }}" method="POST" style="display:inline;">
                             @csrf
                             @method('DELETE')

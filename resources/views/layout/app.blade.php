@@ -19,7 +19,14 @@
                                 <a href="{{ route("notion-eloquent") }}">ELOQUENT</a>
                             </div>
                     </li>
-                    <li><a href="{{ route("liste") }}">Plus</a></li>
+                    <li class="menu">
+                        <a href="#">Plus+</a>
+                            <div class="propositions">
+                                <a href="{{  route("liste") }}">Eleves</a>
+                                <a href="{{  route("listeclasse") }}">Classe</a>
+                                <a href="{{ route("listetuteur") }}">Parents</a>
+                            </div>
+                    </li>
                     <li><a href="#">Connexion</a></li>
                 </ul>
             </nav>

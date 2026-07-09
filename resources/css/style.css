@@ -69,6 +69,14 @@ tr:hover{
     background:#f5f5f5;
 }
 
+.actions{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+
 .modifier{
     background:#ffc107;
     color:black;
@@ -93,4 +101,31 @@ tr:hover{
 
 .supprimer:hover{
     background:#c82333;
+}
+/*.actions{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.actions form{
+    margin: 0;
+}
+
+.modifier{
+    text-decoration: none;
+    background: #ffc107;
+    color: black;
+    padding: 8px 15px;
+    border-radius: 4px;
+}
+
+.supprimer{
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
 }
