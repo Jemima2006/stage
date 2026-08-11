@@ -1,0 +1,498 @@
+.actualite-card {
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.actualite-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+}
+
+.actualite-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px 12px 0 0;
+    flex-shrink: 0;
+}
+
+.actualite-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 20px 25px 25px;
+}
+
+.actualite-date {
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.actualite-content h3 {
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.actualite-button {
+    margin-top: auto;
+    width: fit-content;
+    padding: 8px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+    background: #1174ce;
+    color: #ffffff;
+    font-weight: 600;
+    text-align: center;
+    display: inline-block;
+}
+
+.actualite-button:hover {
+    background: #095ba5;
+    color: #ffffff;
+}
+
+
+/* ============================= */
+/* GESTION ACTUALITÉS */
+/* ============================= */
+
+.gestion-actualites {
+    color: #26394d;
+}
+
+.gestion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.gestion-header h1 {
+    color: #142b43;
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.gestion-header p {
+    color: #718096;
+    margin: 0;
+}
+
+
+/* BOUTON AJOUTER */
+
+.gestion-header .actualite-button {
+    background: #1174ce;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.gestion-header .actualite-button:hover {
+    background: #095ba5;
+    color: white;
+}
+
+
+/* MESSAGE */
+
+.success-message {
+    background: #e8f7ee;
+    color: #237a45;
+    border: 1px solid #b9e7ca;
+    border-radius: 12px;
+    padding: 12px 18px;
+    margin-bottom: 20px;
+}
+
+
+/* RECHERCHE */
+
+.top-bar {
+    background: #f1f8ff;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.search-container {
+    background: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 20px;
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    max-width: 500px;
+}
+
+.search-icon {
+    color: #718096;
+    font-size: 20px;
+    margin-right: 8px;
+}
+
+.search-container input {
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 11px 5px;
+}
+
+
+/* TABLEAU */
+
+.actualites-table-container {
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.actualites-table-container table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+}
+
+
+/* HEADER TABLEAU */
+
+.actualites-table-container thead {
+    background: #f1f8ff;
+}
+
+.actualites-table-container th {
+    color: #142b43;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 16px 14px;
+    border-bottom: 1px solid #e5e5e5;
+    white-space: nowrap;
+}
+
+
+/* LIGNES */
+
+.actualites-table-container tbody tr {
+    border-bottom: 1px solid #eeeeee;
+    transition: 0.3s;
+}
+
+.actualites-table-container tbody tr:hover {
+    background: #f8fbfe;
+}
+
+.actualites-table-container td {
+    padding: 16px 14px;
+    color: #526477;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+
+/* ID */
+
+.id-badge {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    min-width: 30px;
+    height: 30px;
+
+    background: #edf6ff;
+    color: #1174ce;
+
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+
+/* TITRE */
+
+.title-cell {
+    color: #26394d !important;
+    font-weight: 700;
+    min-width: 230px;
+    max-width: 350px;
+}
+
+
+/* LIEN */
+
+.link-cell {
+    min-width: 220px;
+}
+
+.link-cell a {
+    color: #1174ce;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.link-cell a:hover {
+    color: #095ba5;
+    text-decoration: underline;
+}
+
+.no-link {
+    color: #9aa7b5;
+    font-style: italic;
+}
+
+
+/* DATES */
+
+.date-cell {
+    white-space: nowrap;
+    color: #718096 !important;
+    font-size: 13px;
+}
+
+
+/* ACTIONS */
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    min-width: 180px;
+}
+
+.actions form {
+    margin: 0;
+}
+
+
+/* MODIFIER */
+
+.btn-edit {
+    background: #edf6ff;
+    color: #1174ce;
+    border: 1px solid #cce4fa;
+    padding: 7px 12px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-edit:hover {
+    background: #1174ce;
+    color: white;
+    text-decoration: none;
+}
+
+
+/* SUPPRIMER */
+
+.btn-delete {
+    background: #fff0f0;
+    color: #d64545;
+    border: 1px solid #f4cccc;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-delete:hover {
+    background: #d64545;
+    color: white;
+}
+
+
+/* AUCUNE ACTUALITÉ */
+
+.empty-message {
+    text-align: center;
+    padding: 40px !important;
+    color: #718096;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width: 768px) {
+
+    .gestion-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .gestion-header h1 {
+        font-size: 28px;
+    }
+
+    .actualites-table-container {
+        overflow-x: auto;
+    }
+
+    .actualites-table-container table {
+        min-width: 1100px;
+    }
+
+}
+
+
+/* ================================= */
+/* FORMULAIRE MODIFICATION ACTUALITE */
+/* ================================= */
+
+.container h2 {
+    color: #142b43;
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+
+/* Bloc formulaire */
+
+.container form {
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+
+    padding: 35px;
+
+    max-width: 800px;
+
+    box-shadow: 0 5px 18px rgba(40, 80, 120, 0.07);
+}
+
+
+/* Champs */
+
+.info {
+    display: flex;
+    flex-direction: column;
+
+    margin-bottom: 22px;
+}
+
+
+.info label {
+    color: #142b43;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+
+.info input,
+.info textarea,
+.info select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #dce6ef;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #26394d;
+    outline: none;
+    transition: 0.3s;
+    background: #ffffff;
+}
+
+
+.info input:focus,
+.info textarea:focus,
+.info select:focus {
+    border-color: #1174ce;
+    box-shadow: 0 0 0 3px rgba(17,116,206,0.12);
+}
+
+
+/* Placeholder */
+
+.info input::placeholder,
+.info textarea::placeholder {
+    color: #9aa7b5;
+}
+
+
+/* Erreurs */
+
+.info p {
+    margin-top: 6px;
+    font-size: 13px;
+}
+
+
+/* Boutons */
+
+.buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+
+.buttons button {
+    background: #1174ce;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.buttons button:hover {
+    background: #095ba5;
+}
+
+
+.buttons a {
+    background: #f1f8ff;
+    color: #1174ce;
+    padding: 10px 22px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+
+.buttons a:hover {
+    background: #1174ce;
+    color: white;
+}
+
+.actu-year-select {
+    border: 1px solid #e5e5e5;
+    border-radius: 20px;
+    padding: 10px 15px;
+    background: white;
+    outline: none;
+    font-size: 14px;
+    color: #26394d;
+    cursor: pointer;
+}
+
+.actu-year-select:focus {
+    border-color: #1174ce;
+}
+
